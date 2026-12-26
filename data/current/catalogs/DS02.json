@@ -1,0 +1,29 @@
+{
+  "code": "DS02",
+  "meta": {
+    "documents": 4195,
+    "rows": 16192,
+    "keyword_rows": 153,
+    "filter_version": "camera_scope_v2"
+  },
+  "all": {
+    "Số lỗi (CVE riêng biệt)": 13511,
+    "Có điểm CVSS 3.x": 12594,
+    "CVSS trung bình": 7.07,
+    "CVSS từ 9 đến 10": 1868,
+    "CVSS từ 7 đến dưới 9": 5791,
+    "Có điểm EPSS": 13434,
+    "EPSS trung bình (%)": 3.355,
+    "Có trong KEV": 136
+  },
+  "filtered": {
+    "Số lỗi (CVE riêng biệt)": 153,
+    "Có điểm CVSS 3.x": 153,
+    "CVSS trung bình": 7.85,
+    "CVSS từ 9 đến 10": 39,
+    "CVSS từ 7 đến dưới 9": 78,
+    "Có điểm EPSS": 153,
+    "EPSS trung bình (%)": 5.195,
+    "Có trong KEV": 4
+  }
+}

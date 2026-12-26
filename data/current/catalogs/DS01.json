@@ -1,0 +1,27 @@
+{
+  "code": "DS01",
+  "meta": {
+    "rows": 276,
+    "keyword_rows": 276
+  },
+  "all": {
+    "Số lỗi (CVE riêng biệt)": 276,
+    "Có điểm CVSS 3.x": 232,
+    "CVSS trung bình": 7.94,
+    "CVSS từ 9 đến 10": 69,
+    "CVSS từ 7 đến dưới 9": 101,
+    "Có điểm EPSS": 276,
+    "EPSS trung bình (%)": 5.991,
+    "Có trong KEV": 1
+  },
+  "filtered": {
+    "Số lỗi (CVE riêng biệt)": 276,
+    "Có điểm CVSS 3.x": 232,
+    "CVSS trung bình": 7.94,
+    "CVSS từ 9 đến 10": 69,
+    "CVSS từ 7 đến dưới 9": 101,
+    "Có điểm EPSS": 276,
+    "EPSS trung bình (%)": 5.991,
+    "Có trong KEV": 1
+  }
+}

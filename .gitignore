@@ -1,0 +1,44 @@
+# Public repository: publish only reviewed project files.
+# Deny by default to prevent committing credentials, private datasets and backups.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/app_current.py
+!/camera_console.py
+!/catalog_view.py
+!/research_current.py
+!/product_lookup.py
+!/nvd_reference.py
+!/review_sources.py
+!/scripts/
+/scripts/*
+!/scripts/build_catalog_ids.py
+!/scripts/catalog_metrics.py
+!/scripts/import_variot.ps1
+!/scripts/read_one_local.py
+!/scripts/video_one_local.py
+!/data/
+!/data/current/
+!/data/current/catalogs/
+!/data/current/catalogs/DS01.json
+!/data/current/catalogs/DS02.json
+!/data/current/catalogs/DS03.json
+!/data/current/catalogs/all_cve_ids.json
+!/references/
+!/references/current/
+!/references/current/literature_comparison.csv
+
+# Never publish local simulator passwords, profiles, serials or environment.
+.venv/
+__pycache__/
+.env
+.env.*
+*.pem
+*.key
+/cameras/
+/results/
+/data/raw/
+/tools/
+/.streamlit/
+/publish_BMHTT.ps1
